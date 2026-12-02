@@ -3,6 +3,7 @@ import { Api } from './generated/Api'
 import { ElMessage } from 'element-plus'
 import type { SecurityDataType } from './types'
 import { securityDataManager } from '@/utils/security-data-manager'
+import { getServerBase } from '@/utils/server-config'
 import { projectConfig } from '~/project-config'
 
 const customHttpClient = new HttpClient<SecurityDataType>({
@@ -26,8 +27,8 @@ const gApi = new Api(customHttpClient)
 // 直接访问 axios 实例进行高级配置
 gApi.http.instance.interceptors.request.use(
   (config) => {
-    // 请求拦截器
-    // console.log('Request:', config)
+    // 后端地址支持运行时切换，每次请求都取最新值
+    config.baseURL = getServerBase()
     return config
   },
   (error) => Promise.reject(error),

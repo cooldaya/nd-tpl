@@ -170,7 +170,11 @@ handles.tryRememberAccountFillIn()
         </div>
       </div>
       <div class="w-140 pl-14 text-2xl font-medium pr-20">
-        <div class="pt-24 text-black">Welcome</div>
+        <div class="pt-6 flex items-center gap-2">
+          <span class="shrink-0 text-xs text-black/40">服务器</span>
+          <ServerSwitcher class="text-[#1e4c40]" />
+        </div>
+        <div class="pt-12 text-black">Welcome</div>
         <div class="mt-6">
           <pro-form
             v-model="refData.form"

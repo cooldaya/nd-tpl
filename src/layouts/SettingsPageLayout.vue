@@ -11,7 +11,8 @@ defineOptions({ inheritAttrs: false })
         <span class="text-(--el-color-primary)">{{ projectConfig.title }} </span>
         <span class="text-[#606266]">- {{ projectConfig.subTitle }}</span>
       </div>
-      <div>
+      <div class="flex items-center gap-x-4">
+        <ServerSwitcher class="text-[#606266]" />
         <UserPopperAvatar color="var(--el-color-primary)" />
       </div>
     </div>

@@ -28,7 +28,8 @@ const dashboardRoutes = computed(
           >石柱-小水电站生态流量监测系统</span
         >
       </div>
-      <div class="flex-1 flex items-center justify-end">
+      <div class="flex-1 flex items-center justify-end gap-x-3">
+        <ServerSwitcher class="text-gray-200" />
         <UserPopperAvatar />
       </div>
     </div>

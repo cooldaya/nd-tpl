@@ -34,6 +34,7 @@ declare module 'vue' {
     RouterLink: typeof import('vue-router')['RouterLink']
     RouterView: typeof import('vue-router')['RouterView']
     SearchMenuRight: typeof import('./src/components/pro-crud/SearchMenuRight.vue')['default']
+    ServerSwitcher: typeof import('./src/components/public/ServerSwitcher.vue')['default']
     SiteVideoTree: typeof import('./src/components/modules/dashboard-main/monitor-video/monitor-tools/comps/SiteVideoTree.vue')['default']
     TestMonitorPage: typeof import('./src/components/modules/dashboard-main/monitor-video/monitor-tools/TestMonitorPage.vue')['default']
     TestTabComp: typeof import('./src/components/modules/dashboard-main/monitor-video/monitor-tools/TestTabComp.vue')['default']

@@ -31,9 +31,10 @@ class SecurityDataManager {
     return this.securityData
   }
 
-  clear() {
-    localStore.removeItem(securityDataKey)
+  async clear() {
+    await localStore.removeItem(securityDataKey)
     this.securityData = null
+    gApi.http.setSecurityData(null)
   }
 
   async currentAccessTokenIsExpired() {
