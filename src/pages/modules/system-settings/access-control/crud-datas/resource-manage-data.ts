@@ -155,13 +155,6 @@ const createCrudData = (crudOption: CrudOption | undefined = {}) => {
       span: 12,
       required: true,
       minWidth: 120,
-      props: {
-        onChange(val: string) {
-          if (val && ['-fo', '-vo'].includes(val.slice(-3)) && !crudRefData.form.genCrudPrefix) {
-            crudRefData.form.genCrudPrefix = '/' + val.replace(/(\-fo|\-vo)/, '')
-          }
-        },
-      },
     },
     {
       label: '类型',
