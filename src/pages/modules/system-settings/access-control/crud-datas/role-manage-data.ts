@@ -299,14 +299,20 @@ const createAssignPermissions = () => {
     },
   })
 
-  const treeData = ref<TreeNode[]>()
+  const treeData = ref<TreeNode[]>([])
   gApi
     .apiResourceTreedataPost({
       isEnable: true,
     })
     .then((res) => {
       if (res?.data) {
-        treeData.value = res.data
+        treeData.value = [
+          {
+            id: -1,
+            name: '全部权限',
+            children: res.data,
+          },
+        ]
       }
     })
 
@@ -321,6 +327,7 @@ const createAssignPermissions = () => {
           ref: formElTreeRef,
           data: treeData.value,
           showCheckbox: true,
+          defaultExpandedKeys: [-1],
           props: {
             label: 'name',
             children: 'children',
